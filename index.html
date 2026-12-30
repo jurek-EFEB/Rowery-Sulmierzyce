@@ -3,182 +3,240 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bike &amp; Sport Sulmierzyce | Rowery, Serwis, Sklep Rowerowy</title>
+    <meta name="description" content="Bike & Sport Sulmierzyce: rowery i serwis, hulajnogi KuKirin i Tursor, akumulatory Hertz, Fireball i B-Turbo oraz kosiarki Cedrus.">
+    <meta name="keywords" content="rowery Sulmierzyce, sklep rowerowy Sulmierzyce, serwis rowerów, naprawa rowerów, rowery MTB, rowery miejskie, akcesoria rowerowe, części rowerowe, Bike & Sport, bicycle shop Poland, bike service Sulmierzyce">
 
-    <title>Bike & Sport Sulmierzyce | Rowery, Serwis, Sklep Rowerowy</title>
-
-    <meta name="description" content="Bike & Sport Sulmierzyce - sklep rowerowy, serwis rowerów, sprzedaż rowerów, części i akcesoria.">
-
-    <meta name="keywords" content="
-    rowery Sulmierzyce,
-    sklep rowerowy Sulmierzyce,
-    serwis rowerów,
-    naprawa rowerów,
-    rowery MTB,
-    rowery miejskie,
-    akcesoria rowerowe,
-    części rowerowe,
-    Bike & Sport,
-    bicycle shop Poland,
-    bike service Sulmierzyce
-    ">
-
-    <!-- OPEN GRAPH -->
     <meta property="og:title" content="Bike & Sport Sulmierzyce">
     <meta property="og:description" content="Sklep rowerowy i serwis w Sulmierzycach.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="footer.jpg">
-
-    <!-- TWITTER -->
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#17231a">
 
-    <!-- FAVICON -->
     <link rel="icon" href="favicon.ico" type="image/x-icon">
     <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <link rel="manifest" href="site.webmanifest">
 
-    <!-- FONT -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <script>document.documentElement.classList.add('js');</script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BikeStore",
+        "name": "Bike & Sport",
+        "telephone": "+48792449303",
+        "email": "a.cybulski@o2.pl",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Plac Kościuszki 14",
+            "addressLocality": "Sulmierzyce",
+            "addressCountry": "PL"
+        },
+        "sameAs": "https://www.facebook.com/p/RowerySulmierzyce-100063221679029/"
+    }
+    </script>
 </head>
-
 <body>
 
-<!-- PASEK GÓRNY / NAVBAR -->
-<nav class="navbar">
-    <div class="nav-container">
-        <a href="#" class="nav-logo">Bike & Sport</a>
+<a class="skip-link" href="#main">Przejdź do treści</a>
 
-        <!-- Przycisk Hamburger (tylko na telefony) -->
-        <button class="menu-toggle" id="menuToggle" aria-label="Otwórz menu">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
-
-        <!-- Rozwijalne menu -->
-        <ul class="nav-links" id="navLinks">
-            <li><a href="#about">O nas</a></li>
-            <li><a href="#news">Aktualności</a></li>
-            <li><a href="#services">Usługi</a></li>
-            <li><a href="#contact">Kontakt</a></li>
-            <li><a href="https://www.facebook.com/p/RowerySulmierzyce-100063221679029/" target="_blank" class="nav-social">Facebook</a></li>
-            <li><a href="tel:+48792449303" class="nav-btn">📞 792 449 303</a></li>
-        </ul>
-    </div>
-</nav>
-
-<header class="hero">
-    <div class="hero-content">
-        <h1>Bike & Sport</h1>
-        <p>Rowery • Serwis • Akcesoria</p>
-        <a href="#contact" class="btn">Kontakt</a>
-    </div>
+<header>
+    <nav class="navbar" aria-label="Menu główne">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">Bike &amp; Sport</a>
+            <button type="button" class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">O nas</a></li>
+                <li><a href="#news">Aktualności</a></li>
+                <li><a href="#services">Usługi</a></li>
+                <li><a href="#contact">Kontakt</a></li>
+                <li><a href="https://www.facebook.com/p/RowerySulmierzyce-100063221679029/" target="_blank" rel="noopener noreferrer">Facebook<span class="sr-only"> (nowa karta)</span></a></li>
+                <li><a href="tel:+48792449303" class="nav-btn" aria-label="Zadzwoń: 792 449 303"><span aria-hidden="true">📞</span> 792 449 303</a></li>
+            </ul>
+        </div>
+    </nav>
 </header>
 
-<section id="about" class="section">
+<main id="main" tabindex="-1">
+
+<section class="hero" aria-labelledby="hero-title">
     <div class="container">
-        <h2>Bike&Sport – Rowery Sulmierzyce</h2>
-        <p>Bike&Sport to miejsce stworzone z pasji do rowerów i aktywnego stylu życia. Od ponad 10 lat dostarczamy naszym klientom sprawdzone rozwiązania oraz fachowe doradztwo w zakresie sprzedaży i serwisu rowerów.<br><br>
-
-W naszej ofercie znajdziesz szeroki wybór nowych rowerów oraz hulajnóg elektrycznych renomowanych producentów. Oferujemy również bogaty asortyment części rowerowych, akcesoriów i wyposażenia, które pozwolą Ci zadbać o komfort oraz bezpieczeństwo podczas każdej jazdy.<br><br>
-
-Posiadamy własny, profesjonalny serwis rowerowy, w którym wykonujemy przeglądy, naprawy oraz kompleksową obsługę rowerów. Dzięki wieloletniemu doświadczeniu i indywidualnemu podejściu do każdego klienta gwarantujemy wysoką jakość usług oraz fachową pomoc przy wyborze odpowiedniego sprzętu.<br><br>
-
-Zapraszamy do Bike&Sport w Sulmierzycach – miejsca, gdzie pasja spotyka się z profesjonalizmem.</p>
-    </div>
-</section>
-
-<section id="news" class="section video-section">
-    <div class="container">
-        <h2>Aktualności</h2>
-        <div class="fb-widget-container">
-            <!-- Szerokość zmieniona na 340px, aby pasowało na każdy telefon -->
-            <iframe 
-                src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D100063221679029&tabs=timeline&width=340&height=600&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=false&appId" 
-                width="340" 
-                height="600" 
-                style="border:none;overflow:hidden;max-width:100%;" 
-                scrolling="no" 
-                frameborder="0" 
-                allowfullscreen="true" 
-                allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
-            </iframe>
+        <h1 id="hero-title">Bike &amp; Sport</h1>
+        <p>Rowery, serwis i akcesoria w Sulmierzycach</p>
+        <div class="actions">
+            <a href="#contact" class="btn">Kontakt</a>
+            <a href="tel:+48792449303" class="btn btn-outline">Zadzwoń do nas</a>
         </div>
     </div>
 </section>
 
-<section id="services" class="section gray">
-    <div class="container">
-        <h2>Usługi</h2>
-
-        <div class="grid">
-            <div class="card">🚴 Rowery</div>
-            <div class="card">🔧 Serwis</div>
-            <div class="card">🛞 Akcesoria</div>
-            <div class="card">⚙️ Doradztwo</div>
+<section id="about" class="section" aria-labelledby="about-title">
+    <div class="container split">
+        <h2 id="about-title">Bike&amp;Sport – Rowery Sulmierzyce</h2>
+        <div class="prose">
+            <p>Bike&amp;Sport to miejsce stworzone z pasji do rowerów i aktywnego stylu życia. Od ponad 10 lat dostarczamy naszym klientom sprawdzone rozwiązania oraz fachowe doradztwo w zakresie sprzedaży i serwisu rowerów.</p>
+            <p>W naszej ofercie znajdziesz szeroki wybór nowych rowerów oraz hulajnóg elektrycznych renomowanych producentów. Oferujemy również bogaty asortyment części rowerowych, akcesoriów i wyposażenia, które pozwolą Ci zadbać o komfort oraz bezpieczeństwo podczas każdej jazdy.</p>
+            <p>Posiadamy własny, profesjonalny serwis rowerowy, w którym wykonujemy przeglądy, naprawy oraz kompleksową obsługę rowerów. Dzięki wieloletniemu doświadczeniu i indywidualnemu podejściu do każdego klienta gwarantujemy wysoką jakość usług oraz fachową pomoc przy wyborze odpowiedniego sprzętu.</p>
+            <p><strong>Zapraszamy do Bike&amp;Sport w Sulmierzycach – miejsca, gdzie pasja spotyka się z profesjonalizmem.</strong></p>
         </div>
     </div>
 </section>
 
-<section id="contact" class="section">
+<section id="services" class="section soft" aria-labelledby="services-title">
     <div class="container">
-        <h2>Kontakt</h2>
+        <h2 id="services-title">Usługi</h2>
+        <ul class="services">
+            <li><span aria-hidden="true">🚴</span><h3>Rowery</h3><p>Nowe rowery i hulajnogi elektryczne renomowanych producentów.</p></li>
+            <li><span aria-hidden="true">🔧</span><h3>Serwis</h3><p>Przeglądy, naprawy i kompleksowa obsługa rowerów.</p></li>
+            <li><span aria-hidden="true">🔔</span><h3>Akcesoria</h3><p>Części rowerowe, akcesoria i wyposażenie.</p></li>
+            <li><span aria-hidden="true">⚙️</span><h3>Doradztwo</h3><p>Fachowa pomoc przy wyborze odpowiedniego sprzętu.</p></li>
+        </ul>
+    </div>
+</section>
 
+<section id="akumulatory" class="section offer" aria-labelledby="akumulatory-title">
+    <div class="container">
+        <h2 id="akumulatory-title">Akumulatory</h2>
+        <img class="banner" src="akumulatory.webp" width="1600" height="800" loading="lazy" alt="Akumulatory Hertz, Fireball i B-Turbo z bezpłatną diagnostyką">
+        <div class="offer-details">
+            <div>
+                <p>Oferujemy akumulatory samochodowe marek <strong>Hertz</strong>, <strong>Fireball</strong> i <strong>B-Turbo</strong>. Nie wiesz, w jakim stanie jest Twój akumulator? Skorzystaj z bezpłatnej diagnostyki, a jeśli przyjdzie czas na wymianę, pomożemy dobrać odpowiedni model.</p>
+                <a class="btn" href="tel:+48792449303">Zadzwoń i zapytaj o diagnostykę</a>
+            </div>
+            <ul class="checklist">
+                <li>Bezpłatna diagnostyka</li>
+                <li>Wysoka moc rozruchowa</li>
+                <li>Niezawodność w każdej porze roku</li>
+                <li>Szeroki wybór modeli</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="hulajnogi" class="section soft offer" aria-labelledby="hulajnogi-title">
+    <div class="container">
+        <h2 id="hulajnogi-title">Hulajnogi elektryczne</h2>
+        <img class="banner" src="hulajnogi.webp" width="1600" height="800" loading="lazy" alt="Dwie hulajnogi elektryczne marek KuKirin i Tursor">
+        <div class="offer-details">
+            <div>
+                <p>Wygodnie dojedziesz do pracy, szkoły czy na zakupy. W naszej ofercie znajdziesz hulajnogi elektryczne <strong>KuKirin</strong> i <strong>Tursor</strong>. Prowadzimy ich sprzedaż, a także naprawiamy i serwisujemy hulajnogi.</p>
+                <a class="btn" href="tel:+48792449303">Zadzwoń i zapytaj o hulajnogi</a>
+            </div>
+            <ul class="checklist">
+                <li>Duży zasięg</li>
+                <li>Komfort jazdy</li>
+                <li>Niezawodność</li>
+                <li>Sprzedaż, naprawa i serwis</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="kosiarki" class="section offer" aria-labelledby="kosiarki-title">
+    <div class="container">
+        <h2 id="kosiarki-title">Kosiarki Cedrus <span class="badge">Nowość w ofercie</span></h2>
+        <img class="banner" src="kosiarki.webp" width="1600" height="800" loading="lazy" alt="Kosiarka spalinowa, traktorek ogrodowy i robot koszący marki Cedrus">
+        <div class="offer-details">
+            <div>
+                <p>Teraz w Bike&amp;Sport zadbasz również o trawnik. Polecamy sprzęt marki <strong>Cedrus</strong>: doradzimy, który model sprawdzi się w Twoim ogrodzie, i zajmiemy się jego serwisem.</p>
+                <a class="btn" href="tel:+48792449303">Zadzwoń i zapytaj o kosiarki</a>
+            </div>
+            <ul class="checklist">
+                <li>Kosiarki spalinowe</li>
+                <li>Traktorki ogrodowe</li>
+                <li>Roboty koszące</li>
+                <li>Sprzedaż, serwis i doradztwo</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="news" class="section soft news" aria-labelledby="news-title">
+    <div class="container">
+        <h2 id="news-title">Aktualności</h2>
+        <div class="fb-widget">
+            <iframe id="fbFrame" title="Aktualności Bike & Sport z Facebooka" loading="lazy"
+                src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D100063221679029&tabs=timeline&width=340&height=600&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=false&appId"
+                width="340" height="600" allowfullscreen
+                allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+        </div>
+        <p>Nie widzisz wpisów? <a href="https://www.facebook.com/p/RowerySulmierzyce-100063221679029/" target="_blank" rel="noopener noreferrer">Otwórz nasz profil na Facebooku<span class="sr-only"> (nowa karta)</span></a></p>
+    </div>
+</section>
+
+<section id="contact" class="section" aria-labelledby="contact-title">
+    <div class="container">
+        <h2 id="contact-title">Kontakt</h2>
         <div class="contact">
-            <div class="info">
-
-                <p><strong>Adres:</strong><br>
-                <a href="https://www.google.com/maps?q=Plac+Kościuszki+14+Sulmierzyce" target="_blank">
-                    Plac Kościuszki 14, Sulmierzyce
-                </a></p>
-
-                <p><strong>Telefon:</strong><br>
-                <a href="tel:+48792449303">+48 792 449 303</a></p>
-
-                <p><strong>Email:</strong><br>
-                <a href="mailto:a.cybulski@o2.pl">a.cybulski@o2.pl</a></p>
-
-                <p><strong>Facebook:</strong><br>
-                <a href="https://www.facebook.com/p/RowerySulmierzyce-100063221679029/" target="_blank">
-                    Rowery Sulmierzyce Facebook
-                </a></p>
-
-            </div>
-
-            <div class="map">
-                <iframe
-                    src="https://www.google.com/maps?q=Plac+Ko%C5%9Bciuszki+14+Sulmierzyce&output=embed"
-                    loading="lazy">
-                </iframe>
-            </div>
+            <dl class="info">
+                <div><dt>Adres</dt><dd><a href="https://www.google.com/maps?q=Plac+Kościuszki+14+Sulmierzyce" target="_blank" rel="noopener noreferrer">Plac Kościuszki 14, Sulmierzyce<span class="sr-only"> (mapa, nowa karta)</span></a></dd></div>
+                <div><dt>Telefon</dt><dd><a href="tel:+48792449303">+48 792 449 303</a></dd></div>
+                <div><dt>Email</dt><dd><a href="mailto:a.cybulski@o2.pl">a.cybulski@o2.pl</a></dd></div>
+                <div><dt>Facebook</dt><dd><a href="https://www.facebook.com/p/RowerySulmierzyce-100063221679029/" target="_blank" rel="noopener noreferrer">Rowery Sulmierzyce Facebook<span class="sr-only"> (nowa karta)</span></a></dd></div>
+            </dl>
+            <iframe class="map" title="Mapa dojazdu: Plac Kościuszki 14, Sulmierzyce" loading="lazy"
+                src="https://www.google.com/maps?q=Plac+Ko%C5%9Bciuszki+14+Sulmierzyce&output=embed"></iframe>
         </div>
     </div>
 </section>
+
+</main>
 
 <footer class="footer">
     <picture>
         <source media="(max-width: 768px)" srcset="smaller-footer.jpg">
-        <img src="footer.jpg" alt="Bike & Sport Sulmierzyce banner">
+        <img src="footer.jpg" alt="Bike & Sport Sulmierzyce banner" loading="lazy">
     </picture>
+    <div class="footer-info">
+        <div class="container footer-bottom">
+            <p>© <span id="year">2026</span> Bike &amp; Sport Sulmierzyce</p>
+            <a href="#">Wróć na górę</a>
+        </div>
+    </div>
 </footer>
 
-<!-- Skrypt obsługi rozwijania menu na mobilkach -->
 <script>
+    const nav = document.querySelector('.navbar');
     const toggleBtn = document.getElementById('menuToggle');
     const navLinks = document.getElementById('navLinks');
+    const setMenu = open => {
+        navLinks.classList.toggle('active', open);
+        toggleBtn.setAttribute('aria-expanded', open);
+    };
 
-    toggleBtn.addEventListener('click', () => {
-        navLinks.classList.toggle('active');
+    toggleBtn.addEventListener('click', () => setMenu(!navLinks.classList.contains('active')));
+    navLinks.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+    document.addEventListener('click', e => { if (!nav.contains(e.target)) setMenu(false); });
+    nav.addEventListener('focusout', e => { if (e.relatedTarget && !nav.contains(e.relatedTarget)) setMenu(false); });
+    document.addEventListener('keydown', e => {
+        if (e.key === 'Escape' && navLinks.classList.contains('active')) {
+            setMenu(false);
+            toggleBtn.focus();
+        }
     });
 
-    document.querySelectorAll('.nav-links a').forEach(link => {
-        link.addEventListener('click', () => {
-            navLinks.classList.remove('active');
-        });
-    });
+    // Dopasowanie szerokości widżetu Facebooka (wtyczka obsługuje 180–500 px)
+    const fb = document.getElementById('fbFrame');
+    let timer;
+    const fitFacebook = () => {
+        const width = Math.max(180, Math.min(500, Math.floor(fb.parentElement.clientWidth)));
+        if (width === Number(fb.width)) return;
+        const url = new URL(fb.src);
+        url.searchParams.set('width', width);
+        fb.width = width;
+        fb.src = url;
+    };
+    fitFacebook();
+    addEventListener('resize', () => { clearTimeout(timer); timer = setTimeout(fitFacebook, 300); });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
 </script>
 
 </body>
